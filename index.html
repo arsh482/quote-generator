@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My First Website</title>
+    <style>
+        body {
+            font-family: Arial;
+            text-align: center;
+            background-color: #222;
+            color: white;
+            padding-top: 100px;
+        }
+        button {
+            padding: 10px 20px;
+            font-size: 16px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Random Quote Generator</h1>
+    <p id="quote">Click the button to get a quote</p>
+    <button onclick="newQuote()">New Quote</button>
+
+    <script>
+        const quotes = [
+            "Stay hungry, stay foolish.",
+            "Code is like humor. When you have to explain it, it’s bad.",
+            "Dream big. Start small. Act now.",
+            "Consistency beats motivation."
+        ];
+
+        function newQuote() {
+            const random = Math.floor(Math.random() * quotes.length);
+            document.getElementById("quote").innerText = quotes[random];
+        }
+    </script>
+
+</body>
+</html>
